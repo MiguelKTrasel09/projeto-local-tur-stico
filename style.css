@@ -1,64 +1,96 @@
-*{
-    display: block;
-    text-align: left;
-    margin: 40px;
-   
-}
+* {
 
+display: block;
+
+margin: 40px;
+
+justify-content: left;
+
+}
 
 h1{
-    font-size: 50px;
-    text-align: left;
-    letter-spacing: 1px;
-}
 
+font-size: 50px;
+
+text-align: left;
+
+letter-spacing: 1px;
+
+}
 
 h2{
-    font-size: 32px;
-    text-align: left;
+
+font-size: 32px;
+
+text-align: left;
+
 }
 
-#subtitulo{
+.subtitulo{
 
-    text-align: center;
+text-align: center;
+
 }
 
+.subtitle{
 
+font-weight: bold;
+
+}
 
 p{
-    font-size: 16px;
-    font-weight: regular;
-    text-align: left;
-    letter-spacing: 1px;
-    line-height: 1.2em;
+
+font-size: 16px;
+
+text-align: left;
+
+letter-spacing: 1px;
+
+line-height: 1.2em;
+
+font-weight: regular;
+
 }
 
+.lista{
 
+color: blue;
 
+list-style: circle;
 
+padding-left: 20px;
+
+}
 
 h3{
-    color: #E1624F;
-    font-size: 28px;
-    text-align: left;
+
+color: #E1624F;
+
+font-size: 28px;
+
+text-align: left;
 
 }
 
 h1, h2, h3{
-    font-weight: bold;
+
+font-weight: bold;
+
 }
 
+#about{
 
+text-align: left;
 
-ul{
-    color: #0C51A7;
-    font-weight: bold;
-    text-align: left;
-    font-size: medium;
-    letter-spacing: 1px;
-    margin: auto;
+}
+
+ul li::marker {
+
+color: #333333;
+
 }
 
 footer{
-    text-align: center;
+
+text-align: center;
 }
