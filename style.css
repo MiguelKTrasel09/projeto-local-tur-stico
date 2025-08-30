@@ -1,0 +1,57 @@
+*{
+    text-align: center;
+    margin:40px, 40px, 40px, 40px;
+}
+
+
+
+
+h1{
+    font-size: 36px;
+
+}
+
+
+h2{
+    font-size: 32px;
+
+}
+
+#subtitulo{
+
+    text-align: center;
+}
+
+
+
+p{
+    font-size: 16px;
+    font-weight: regular;
+    text-align: center;
+}
+
+
+
+
+
+
+h3{
+    color: #E1624F;
+    font-size: 28px;
+
+}
+
+h1, h2, h3{
+    font-weight: bold;
+}
+
+
+
+ul{
+    color: #0C51A7;
+    font-weight: bold;
+}
+
+footer{
+    text-align: center;
+}
